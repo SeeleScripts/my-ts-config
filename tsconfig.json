@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    // Specify the module code generation strategy.
+    "module": "commonjs",
+    // Ensure that imports and exports are handled consistently with how they'll be emitted.
+    "verbatimModuleSyntax": true,
+    // Control how TypeScript determines if a file is a script or a module.
+    "moduleDetection": "force",
+
+    // Enable all strict type-checking options.
+    "strict": true,
+
+    // Specify path mapping for module names.
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    // Raise error on unused parameters in functions.
+    "noUnusedParameters": true,
+    // Raise error on unused local variables.
+    "noUnusedLocals": true,
+    // Disallow unused labels.
+    "allowUnusedLabels": false,
+    // Ensure side-effect imports are checked for existence.
+    "noUncheckedSideEffectImports": true,
+    // Report errors for fallthrough cases in switch statements.
+    "noFallthroughCasesInSwitch": true,
+    // Disallow unreachable code.
+    "allowUnreachableCode": false,
+
+    // Include 'undefined' in the type of an index access (e.g., arr[i]).
+    "noUncheckedIndexedAccess": true,
+    // Restrict usage to syntax that can be erased from the source (avoiding enums, etc.).
+    "erasableSyntaxOnly": true,
+
+    // Ensure that overrides in classes are explicitly marked with the 'override' modifier.
+    "noImplicitOverride": true,
+    // Prevent setting optional properties to 'undefined' unless explicitly typed as such.
+    "exactOptionalPropertyTypes": true,
+
+    // Allow JavaScript files to be compiled.
+    "allowJs": true,
+    // Enable type checking in JavaScript files.
+    "checkJs": true
+  },
+  // Specify a list of files/folders to exclude from the project.
+  "exclude": ["node_modules"],
+  // Specify a list of files/folders to include in the project.
+  "include": ["src"]
+}
